@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-12",
   "profile": "https://scholar.google.com/citations?user=7_JEALYAAAAJ&hl=en",
-  "citations": 226,
+  "citations": 227,
   "h_index": 5,
   "i10_index": 4,
   "by_year": {
@@ -10,7 +10,7 @@
     "2023": 34,
     "2024": 27,
     "2025": 51,
-    "2026": 77
+    "2026": 78
   },
   "papers": {
     "IjCSPb-OGe4C": {
@@ -27,7 +27,7 @@
     },
     "ufrVoPGSRksC": {
       "title": "Multilevel innovation policy mix: impact of regional, national, and European R&D grants",
-      "cites": 22,
+      "cites": 23,
       "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=13461325311035780845",
       "view_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=7_JEALYAAAAJ&citation_for_view=7_JEALYAAAAJ:ufrVoPGSRksC"
     },
