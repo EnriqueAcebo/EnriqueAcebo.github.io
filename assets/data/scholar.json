@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "profile": "https://scholar.google.com/citations?user=7_JEALYAAAAJ&hl=en",
-  "citations": 227,
+  "citations": 228,
   "h_index": 5,
   "i10_index": 4,
   "by_year": {
@@ -9,7 +9,7 @@
     "2022": 31,
     "2023": 34,
     "2024": 27,
-    "2025": 50,
+    "2025": 51,
     "2026": 79
   },
   "papers": {
@@ -33,7 +33,7 @@
     },
     "Tyk-4Ss8FVUC": {
       "title": "The impact of university–industry relationships on firms’ performance: A meta-regression analysis",
-      "cites": 21,
+      "cites": 22,
       "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=1177326663558645963",
       "view_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=7_JEALYAAAAJ&citation_for_view=7_JEALYAAAAJ:Tyk-4Ss8FVUC"
     },
