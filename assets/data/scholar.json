@@ -1,7 +1,7 @@
 {
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "profile": "https://scholar.google.com/citations?user=7_JEALYAAAAJ&hl=en",
-  "citations": 230,
+  "citations": 231,
   "h_index": 5,
   "i10_index": 4,
   "by_year": {
@@ -10,7 +10,8 @@
     "2023": 34,
     "2024": 27,
     "2025": 51,
-    "2026": 81
+    "2026": 82,
+    "2027": 1
   },
   "papers": {
     "IjCSPb-OGe4C": {
@@ -21,7 +22,7 @@
     },
     "UeHWp8X0CEIC": {
       "title": "Do financial constraints moderate the relationship between innovation subsidies and firms' R&D investment?",
-      "cites": 38,
+      "cites": 39,
       "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=5134168052000158707",
       "view_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=7_JEALYAAAAJ&citation_for_view=7_JEALYAAAAJ:UeHWp8X0CEIC"
     },
